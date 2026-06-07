@@ -1,0 +1,6 @@
+{
+  "name": "Weekly Lesson Plan Portal",
+  "description": "An interactive weekly lesson planner and curriculum explorer for students, designed for tracking daily assignments and matching objectives with simulated reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
